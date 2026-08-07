@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://api.rubis.app/v2/scrap/T1wfLEuuqpN4FKQA/raw"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/HolixRevenge/Revengerzzz/refs/heads/main/lua"))()
